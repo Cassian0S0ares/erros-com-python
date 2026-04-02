@@ -1,0 +1,3 @@
+Nome: cassiano | idade 25
+Nome: lucas | idade: 534
+Nome: vo passa | idade: 10
